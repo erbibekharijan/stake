@@ -1,0 +1,6 @@
+{
+  "name": "The Velvet Hall — Fest Casino Night",
+  "description": "A play-money college fest casino platform featuring interactive game tables with simple rules, instant starting-chip sign-up, live table seat availability, and a real-time chip leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
